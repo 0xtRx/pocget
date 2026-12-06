@@ -8,7 +8,7 @@ Think of it as searchsploit for the PoC repos scattered across GitHub:
 search by CVE id or keyword, pick from the matches, and clone the one you
 want into your working folder.
 
-<img width="604" height="316" alt="Screenshot 2026-12-06 164239" src="https://github.com/user-attachments/assets/98f31a0c-5c80-4ed3-8b72-eac2ec1833b0" />
+<img width="617" height="391" alt="image" src="https://github.com/user-attachments/assets/d1ff0022-8fd0-49bd-ae79-080ba9151b97" />
 
 
 ## Features
